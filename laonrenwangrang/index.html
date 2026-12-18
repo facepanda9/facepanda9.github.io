@@ -1,0 +1,805 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>老女人网_中老年女性生活方式平台_成熟女性资讯与交流社区</title>
+<meta name="description" content="老女人网是面向成熟女性的生活方式平台，提供中老年女性健康养生、穿搭美学、情感陪伴、兴趣学习和生活消费资讯，打造温暖可信的女性交流社区。">
+<meta name="keywords" content="老女人网,中老年女性,成熟女性,女性健康,女性穿搭,女性情感,女性生活">
+<meta name="theme-color" content="#8c3b6b">
+<link rel="canonical" href="https://www.laonyvren.example/">
+<style>
+:root{
+  --brand:#8c3b6b;
+  --brand-dark:#6b2a50;
+  --brand-soft:#f7e9f1;
+  --accent:#c7793f;
+  --accent-soft:#fdf1e6;
+  --ink:#2b2530;
+  --ink-soft:#5b5361;
+  --line:#e6dde4;
+  --bg:#fbf8fa;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(107,42,80,.10);
+  --shadow-sm:0 4px 14px rgba(107,42,80,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none;margin:0;padding:0}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99}
+.skip:focus{left:8px;top:8px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(251,248,250,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.25rem;color:var(--brand-dark);letter-spacing:.02em}
+.logo-mark{
+  width:2.4rem;height:2.4rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:1.05rem;font-weight:700;flex:none;
+}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.55rem .8rem;font-size:.95rem;cursor:pointer;font-family:inherit;
+}
+.main-nav ul{display:flex;gap:.35rem;flex-wrap:wrap;align-items:center}
+.main-nav a{
+  display:inline-block;padding:.45rem .8rem;border-radius:999px;font-size:.95rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark)}
+.nav-cta{background:var(--brand)!important;color:#fff!important}
+.nav-cta:hover{background:var(--brand-dark)!important}
+@media (max-width:900px){
+  .nav-toggle{display:inline-block}
+  .main-nav{display:none;width:100%}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;align-items:stretch;padding:.4rem 0 1rem;gap:.2rem}
+  .main-nav a{display:block;padding:.7rem 1rem;border-radius:10px}
+  .header-inner{flex-wrap:wrap}
+}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1200px 500px at 85% -10%,rgba(199,121,63,.16),transparent 60%),
+    linear-gradient(160deg,#fdf4f9 0%,#f6edf5 55%,#fbf3ea 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;padding:3.2rem 0 3.4rem}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:var(--white);border:1px solid var(--line);color:var(--brand-dark);
+  border-radius:999px;padding:.35rem .9rem;font-size:.85rem;font-weight:600;box-shadow:var(--shadow-sm);
+}
+.hero h1{font-size:clamp(1.8rem,4.2vw,2.9rem);margin:1rem 0 .8rem;color:var(--brand-dark);letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero-lead{font-size:1.05rem;color:var(--ink-soft);max-width:38rem}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.6rem}
+.stat strong{display:block;font-size:1.45rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--ink-soft)}
+.hero-media{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow)}
+.hero-media img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(43,37,48,.82);color:#fff;
+  padding:.55rem .9rem;border-radius:12px;font-size:.85rem;backdrop-filter:blur(6px);
+}
+@media (max-width:860px){
+  .hero-inner{grid-template-columns:1fr;padding:2.2rem 0 2.6rem}
+  .hero-media{order:-1}
+}
+
+/* Section basics */
+section{padding:3.2rem 0}
+.section-head{max-width:44rem;margin-bottom:1.8rem}
+.section-head .kicker{color:var(--accent);font-weight:700;font-size:.86rem;letter-spacing:.12em;text-transform:uppercase}
+.section-head h2{font-size:clamp(1.45rem,2.6vw,2rem);color:var(--brand-dark);margin-top:.35rem}
+.section-head p{color:var(--ink-soft);margin-bottom:0}
+.alt{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* Value cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow-sm);transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#e2c7d8}
+.card h3{font-size:1.12rem;color:var(--brand-dark)}
+.card p{color:var(--ink-soft);font-size:.96rem;margin-bottom:0}
+.card-icon{
+  width:2.7rem;height:2.7rem;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand);font-size:1.2rem;margin-bottom:.9rem;font-weight:700;
+}
+@media (max-width:900px){.grid-3{grid-template-columns:1fr}}
+@media (max-width:760px){.grid-2{grid-template-columns:1fr}}
+
+/* Filters */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-soft);
+  border-radius:999px;padding:.4rem .95rem;font-size:.9rem;cursor:pointer;font-family:inherit;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.5rem;flex:1;min-width:220px}
+.search-box input{
+  flex:1;border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;font-size:.92rem;
+  font-family:inherit;background:var(--white);color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand)}
+.empty-tip{color:var(--ink-soft);font-size:.95rem;padding:1rem 0;display:none}
+.empty-tip.show{display:block}
+
+/* Article cards */
+.articles{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.article{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;box-shadow:var(--shadow-sm);
+  transition:transform .25s,box-shadow .25s;
+}
+.article:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.article.hide{display:none}
+.article figure{margin:0;position:relative}
+.article figure img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.article .tag{
+  position:absolute;top:.75rem;left:.75rem;background:rgba(140,59,107,.92);color:#fff;
+  font-size:.78rem;padding:.22rem .65rem;border-radius:999px;
+}
+.article-body{padding:1.1rem 1.2rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.article-body h3{font-size:1.06rem;color:var(--brand-dark);margin-bottom:.45rem}
+.article-body p{font-size:.93rem;color:var(--ink-soft);margin-bottom:.9rem}
+.article-meta{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.5rem;font-size:.85rem;color:var(--ink-soft)}
+.actions{display:flex;gap:.45rem;align-items:center}
+.act{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-soft);
+  border-radius:999px;padding:.28rem .7rem;font-size:.82rem;cursor:pointer;font-family:inherit;
+  transition:all .2s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.act:hover{border-color:var(--brand);color:var(--brand)}
+.act.liked{background:#fdeef5;border-color:var(--brand);color:var(--brand);font-weight:600}
+.act.saved{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);font-weight:600}
+@media (max-width:980px){.articles{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.articles{grid-template-columns:1fr}}
+
+/* People / Experts */
+.people{display:grid;grid-template-columns:repeat(4,1fr);gap:1.3rem}
+.person{background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;text-align:center;transition:transform .25s,box-shadow .25s}
+.person:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.person img{aspect-ratio:1/1;object-fit:cover;width:100%}
+.person-body{padding:1rem}
+.person-body h3{font-size:1.02rem;margin-bottom:.2rem;color:var(--brand-dark)}
+.person-body span{font-size:.86rem;color:var(--accent);font-weight:600}
+.person-body p{font-size:.9rem;color:var(--ink-soft);margin:.5rem 0 .9rem}
+.btn-line{
+  display:inline-block;border:1px solid var(--brand);color:var(--brand);border-radius:999px;
+  padding:.35rem .95rem;font-size:.85rem;cursor:pointer;background:transparent;font-family:inherit;transition:all .2s;
+}
+.btn-line:hover{background:var(--brand);color:#fff}
+@media (max-width:900px){.people{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:480px){.people{grid-template-columns:1fr}}
+
+/* Timeline / News */
+.news-list{display:grid;gap:1rem}
+.news-item{
+  display:grid;grid-template-columns:120px 1fr;gap:1.2rem;align-items:center;
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.2rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.news-item:hover{border-color:#e2c7d8;box-shadow:var(--shadow-sm)}
+.news-date{text-align:center;border-right:1px solid var(--line);padding-right:1rem}
+.news-date strong{display:block;font-size:1.35rem;color:var(--brand);line-height:1.1}
+.news-date span{font-size:.82rem;color:var(--ink-soft)}
+.news-item h3{font-size:1.02rem;margin-bottom:.25rem;color:var(--brand-dark)}
+.news-item p{font-size:.92rem;color:var(--ink-soft);margin:0}
+@media (max-width:640px){.news-item{grid-template-columns:1fr}.news-date{border-right:0;border-bottom:1px solid var(--line);padding:0 0 .6rem;text-align:left;display:flex;gap:.6rem;align-items:baseline}}
+
+/* FAQ */
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.2rem;font-size:.98rem;
+  font-family:inherit;color:var(--brand-dark);font-weight:600;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .plus{flex:none;width:1.4rem;height:1.4rem;border-radius:50%;background:var(--brand-soft);color:var(--brand);display:grid;place-items:center;font-size:.9rem;transition:transform .25s}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:22rem;padding:0 1.2rem 1.1rem}
+.faq-a p{font-size:.94rem;color:var(--ink-soft);margin:0}
+
+/* CTA band */
+.cta{
+  background:linear-gradient(135deg,var(--brand) 0%,var(--brand-dark) 60%,#4f1d3c 100%);
+  color:#fff;border-radius:24px;padding:2.6rem 2rem;text-align:center;box-shadow:var(--shadow);
+}
+.cta h2{color:#fff}
+.cta p{color:rgba(255,255,255,.86);max-width:36rem;margin:0 auto 1.4rem}
+.btn-solid{
+  display:inline-block;background:#fff;color:var(--brand-dark);border-radius:999px;
+  padding:.7rem 1.6rem;font-weight:700;border:0;cursor:pointer;font-family:inherit;font-size:.98rem;transition:transform .2s;
+}
+.btn-solid:hover{transform:translateY(-2px)}
+
+/* Footer */
+.site-footer{background:#261f2b;color:#cfc6d4;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer p{font-size:.9rem;color:#b3a8ba}
+.site-footer a{color:#d3c9d8;font-size:.9rem}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.footer-links li{margin-bottom:.45rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.83rem;color:#a096a8}
+@media (max-width:760px){.footer-grid{grid-template-columns:1fr;gap:1.4rem}}
+
+/* Toast + modal + back-to-top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:var(--brand-dark);color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .3s;z-index:120;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(38,31,43,.55);display:none;place-items:center;z-index:130;padding:1.2rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:18px;padding:1.8rem;max-width:460px;width:100%;box-shadow:var(--shadow);
+  position:relative;
+}
+.modal h3{color:var(--brand-dark);margin-bottom:.5rem}
+.modal p{color:var(--ink-soft);font-size:.94rem}
+.modal-close{
+  position:absolute;top:.7rem;right:.9rem;background:var(--brand-soft);border:0;color:var(--brand);
+  width:2rem;height:2rem;border-radius:50%;cursor:pointer;font-size:1rem;font-family:inherit;
+}
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .2s;z-index:110;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{transform:translateY(-3px)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo"><span class="logo-mark">老</span>老女人网</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#values">平台理念</a></li>
+        <li><a href="#columns">精选专栏</a></li>
+        <li><a href="#experts">人物志</a></li>
+        <li><a href="#news">近期动态</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join" class="nav-cta">加入社区</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">✦ 面向成熟女性的生活方式平台</span>
+        <h1>老女人网，让每一位<em>成熟女性</em>都被认真看见</h1>
+        <p class="hero-lead">老女人网专注中老年女性的健康、穿搭、情感、兴趣与消费决策。我们相信，岁月沉淀下来的从容与见识，值得被更好地记录、分享和陪伴。这里有来自各行业的女性作者、可执行的生活建议，以及每天更新的社区话题。</p>
+        <div class="hero-stats">
+          <div class="stat"><strong>128,000+</strong><span>注册女性用户</span></div>
+          <div class="stat"><strong>3,600+</strong><span>原创生活专栏</span></div>
+          <div class="stat"><strong>42位</strong><span>驻站女性作者</span></div>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=900&q=70" alt="老女人网推荐的成熟女性生活场景，中老年女性在阳光下微笑交谈" width="900" height="675">
+        <figcaption class="hero-badge">成熟女性 · 真实生活 · 温柔同行</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="values" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Our Belief</div>
+        <h2>老女人网为什么值得信赖</h2>
+        <p>深耕中老年女性内容多年，老女人网坚持真实、专业与温度并重，让每一条资讯都能落到日常生活里。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="card-icon">01</div>
+          <h3>内容审核，拒绝焦虑</h3>
+          <p>老女人网所有健康与消费内容均经过作者署名与编辑复核，不夸大、不制造身材与年龄焦虑，只呈现可验证的实用信息。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">02</div>
+          <h3>同龄视角，真实表达</h3>
+          <p>驻站作者多为40至68岁的女性，她们自己就是读者。关于更年期、退休生活、亲子关系与再就业的分享，来自第一手经验。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">03</div>
+          <h3>社区陪伴，随时回应</h3>
+          <p>从饮食记录到穿搭打卡，从读书会到线下徒步，老女人网的社区小组让成熟女性在线上和线下都能找到同频的伙伴。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="columns">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Columns</div>
+        <h2>精选专栏：健康、穿搭、情感与生活</h2>
+        <p>按主题筛选你关心的内容，也可以用关键词搜索。点击喜欢可点赞，点击收藏会为你在本期会话中保留条目。</p>
+      </div>
+
+      <div class="filters">
+        <div class="search-box">
+          <label for="searchInput" class="skip">搜索专栏</label>
+          <input id="searchInput" type="search" placeholder="搜索：更年期、旗袍、退休、情绪…" autocomplete="off">
+        </div>
+        <button class="chip active" data-tag="all">全部</button>
+        <button class="chip" data-tag="健康">健康养生</button>
+        <button class="chip" data-tag="穿搭">穿搭美学</button>
+        <button class="chip" data-tag="情感">情感陪伴</button>
+        <button class="chip" data-tag="退休">退休生活</button>
+        <button class="chip" data-tag="消费">理性消费</button>
+      </div>
+
+      <div class="articles" id="articleGrid">
+        <article class="article" data-tags="健康">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=700&q=70" alt="中老年女性在公园做舒缓拉伸运动，老女人网健康专栏配图" loading="lazy">
+            <span class="tag">健康养生</span>
+          </figure>
+          <div class="article-body">
+            <h3>更年期睡眠调理：从晚餐时间开始的温柔改变</h3>
+            <p>很多成熟女性在45岁后发现入睡变难。老女人网采访的睡眠管理师建议，把晚餐提前到睡前三小时，并配合十分钟的呼吸练习，效果往往比一味服药更稳。</p>
+            <div class="article-meta">
+              <span>2026-11-28</span>
+              <div class="actions">
+                <button class="act like" aria-pressed="false">♥ 喜欢 <b>128</b></button>
+                <button class="act save" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tags="穿搭">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=700&q=70" alt="成熟女性在镜前挑选素色羊绒衫，老女人网穿搭美学专栏" loading="lazy">
+            <span class="tag">穿搭美学</span>
+          </figure>
+          <div class="article-body">
+            <h3>五十岁以后，衣橱里最该留下的七件单品</h3>
+            <p>与其追逐潮流，不如建立一套稳定的个人色彩。老女人网整理出适合中老年女性的基础衣橱清单：素色针织、直筒长裤、低跟乐福鞋、真丝方巾、长风衣、羊毛外套与一只容量适中的包。</p>
+            <div class="article-meta">
+              <span>2026-11-24</span>
+              <div class="actions">
+                <button class="act like" aria-pressed="false">♥ 喜欢 <b>206</b></button>
+                <button class="act save" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tags="情感">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=700&q=70" alt="两位中老年女性在咖啡馆交谈，老女人网情感陪伴栏目配图" loading="lazy">
+            <span class="tag">情感陪伴</span>
+          </figure>
+          <div class="article-body">
+            <h3>空巢之后，如何重新经营一段婚姻</h3>
+            <p>孩子离家后，许多中年夫妻忽然发现彼此陌生。老女人网邀请婚姻咨询师分享：用“每周一次散步对话”代替情绪化的沟通，让二十五年的默契重新被看见。</p>
+            <div class="article-meta">
+              <span>2026-11-20</span>
+              <div class="actions">
+                <button class="act like" aria-pressed="false">♥ 喜欢 <b>174</b></button>
+                <button class="act save" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tags="退休">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=700&q=70" alt="退休女性在社区课堂学习书法与绘画，老女人网退休生活专栏" loading="lazy">
+            <span class="tag">退休生活</span>
+          </figure>
+          <div class="article-body">
+            <h3>退休第一年：把时间表重新交还给自己</h3>
+            <p>退休不是人生的停摆，而是节奏的转换。老女人网专栏作者记录了三十位女性退休后的第一年，她们有的学起了古琴，有的加入社区读书会，共同的收获是重新拥有了“可预期”的快乐。</p>
+            <div class="article-meta">
+              <span>2026-11-15</span>
+              <div class="actions">
+                <button class="act like" aria-pressed="false">♥ 喜欢 <b>239</b></button>
+                <button class="act save" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tags="消费">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1481437156560-3205f6a55735?auto=format&fit=crop&w=700&q=70" alt="中老年女性在挑选护肤品并阅读成分标签，老女人网理性消费指南" loading="lazy">
+            <span class="tag">理性消费</span>
+          </figure>
+          <div class="article-body">
+            <h3>抗老护肤品怎么挑：先看懂成分表再下单</h3>
+            <p>面对铺天盖地的宣传，成熟女性更需要一张“冷静清单”。老女人网梳理了温和保湿、防晒、抗氧化的基础组合，并提醒读者避开宣称“立即紧致”的高价噱头。</p>
+            <div class="article-meta">
+              <span>2026-11-09</span>
+              <div class="actions">
+                <button class="act like" aria-pressed="false">♥ 喜欢 <b>151</b></button>
+                <button class="act save" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tags="健康">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=700&q=70" alt="餐桌上摆放的清淡蔬食与杂粮饭，老女人网中老年饮食建议配图" loading="lazy">
+            <span class="tag">健康养生</span>
+          </figure>
+          <div class="article-body">
+            <h3>骨密度下降之后的三餐搭配：蛋白质要足，盐要少</h3>
+            <p>中老年女性钙流失速度加快，单靠补充剂并不够。老女人网建议每餐保证一份优质蛋白，配合深绿叶菜与适量豆制品，同时控制腌制食品的摄入，让骨与肌肉一起被照顾。</p>
+            <div class="article-meta">
+              <span>2026-11-05</span>
+              <div class="actions">
+                <button class="act like" aria-pressed="false">♥ 喜欢 <b>187</b></button>
+                <button class="act save" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的专栏，试试更换关键词或选择其他分类。</p>
+    </div>
+  </section>
+
+  <section id="experts" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">People</div>
+        <h2>人物志：她们在书写成熟女性的日常</h2>
+        <p>老女人网的驻站作者来自医学、心理、设计、教育等不同领域，点击可查看作者简介。</p>
+      </div>
+      <div class="people">
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1554151228-14d9def656e4?auto=format&fit=crop&w=500&q=70" alt="老女人网健康栏目作者林知夏医生近照" loading="lazy">
+          <div class="person-body">
+            <h3>林知夏</h3>
+            <span>内分泌科医师</span>
+            <p>专注女性更年期健康科普十二年，主张用生活方式管理替代焦虑式就医。</p>
+            <button class="btn-line author-btn" data-name="林知夏" data-role="内分泌科医师" data-bio="林知夏，主任医师，长期从事女性内分泌与更年期健康管理。她在老女人网负责健康养生专栏，累计发布原创科普一百余篇，擅长把医学名词翻译成日常可执行的建议。">查看简介</button>
+          </div>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=500&q=70" alt="老女人网穿搭专栏作者周慕云形象照" loading="lazy">
+          <div class="person-body">
+            <h3>周慕云</h3>
+            <span>服装造型顾问</span>
+            <p>为成熟女性提供个人色彩诊断，帮助她们找到不被年龄定义的美学表达。</p>
+            <button class="btn-line author-btn" data-name="周慕云" data-role="服装造型顾问" data-bio="周慕云，从业十五年的服装造型顾问，服务过数百位四十岁以上的客户。她强调衣橱的“减法”，认为真正的风格来自对自身身形与生活场景的理解，而不是追逐当季流行。">查看简介</button>
+          </div>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=500&q=70" alt="老女人网情感栏目作者苏亦安心理咨询师近照" loading="lazy">
+          <div class="person-body">
+            <h3>苏亦安</h3>
+            <span>婚姻与家庭咨询师</span>
+            <p>陪伴中年女性梳理亲密关系、亲子边界与自我价值感的重建。</p>
+            <button class="btn-line author-btn" data-name="苏亦安" data-role="婚姻与家庭咨询师" data-bio="苏亦安，国家二级心理咨询师，专注中年女性情绪与家庭关系议题。她的专栏以真实案例为切口，提供可操作的沟通方法，读者评价她“像一位耐心听你讲话的老朋友”。">查看简介</button>
+          </div>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=500&q=70" alt="老女人网退休生活专栏作者何清和近照" loading="lazy">
+          <div class="person-body">
+            <h3>何清和</h3>
+            <span>社区教育工作者</span>
+            <p>记录退休女性的再学习与再出发，倡导有节奏、有社群的第二人生。</p>
+            <button class="btn-line author-btn" data-name="何清和" data-role="社区教育工作者" data-bio="何清和，退休后投身社区老年教育，创办多个女性兴趣小组。她相信学习是最好的抗衰方式，并在老女人网持续记录社区里的真实故事与活动经验。">查看简介</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Updates</div>
+        <h2>老女人网近期动态</h2>
+        <p>平台公告、线下活动与社区话题，第一时间同步给每一位成熟女性用户。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date"><strong>03</strong><span>2026年12月</span></div>
+          <div>
+            <h3>冬季女性健康直播周开启报名</h3>
+            <p>老女人网联合三家社区医院推出冬季骨骼与血压管理系列直播，连续五晚，每场结束后开放十五分钟答疑。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><strong>21</strong><span>2026年11月</span></div>
+          <div>
+            <h3>“重拾笔尖”书写疗愈工作坊落地三城</h3>
+            <p>面向五十岁以上女性的书写疗愈工作坊已在杭州、成都、青岛完成首轮，参与者在三次课程后完成了一本属于自己的小册子。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><strong>09</strong><span>2026年11月</span></div>
+          <div>
+            <h3>专栏作者增至四十二位，新增理财与旅行方向</h3>
+            <p>老女人网编辑部公布新一批驻站作者名单，内容版图扩展至个人理财常识、结伴旅行安全与遗产规划等成熟女性关注的话题。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><strong>27</strong><span>2026年10月</span></div>
+          <div>
+            <h3>社区小组“银发读书会”成员突破两万人</h3>
+            <p>银发读书会从最初的一个城市小组，发展为覆盖十八座城市的线上阅读社群，每月共读一本书并举办一次线上分享。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">FAQ</div>
+        <h2>关于老女人网的常见问答</h2>
+        <p>点击问题展开答案，了解更多关于平台定位、内容生产与社区规范的信息。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">老女人网适合哪些人使用？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>老女人网主要面向四十岁以上的成熟女性，也包括关心母亲、妻子生活状态的家人。无论你正在经历更年期、刚刚退休，还是希望重新规划自己的兴趣与消费，都能在这里找到对应栏目。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">平台上的健康内容由谁负责？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>健康养生类专栏由具备执业背景的医师与营养师撰写，发布前经过编辑复核。我们会在文章末尾标注作者与审阅信息，并明确区分日常建议与必须就医的情况。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何加入社区小组？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>注册成为老女人网用户后，可在“加入社区”入口选择感兴趣的读书、徒步、摄影或手作小组。小组活动以线上讨论为主，每月安排一次线下聚会，报名信息会在组内提前一周公布。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以投稿吗？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>可以。老女人网欢迎成熟女性分享自己的生活经验、旅行见闻与兴趣学习心得。投稿通过编辑部审核后发布，作者可保留署名，并参与平台年度作者评选。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">平台是否会有商品推荐？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>理性消费专栏会基于成分、价格与服务对常见商品进行解析，但不做诱导性推销。所有涉及商业合作的栏目均会显著标注，方便读者自行判断。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="cta">
+        <h2>加入老女人网，与同频的女性一路同行</h2>
+        <p>订阅每周一封的《成熟女性来信》，获取健康、穿搭、情感与退休生活精选内容，也可以直接在站内参与社区话题，分享你的日常。</p>
+        <button class="btn-solid" id="joinBtn">立即加入社区</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>老女人网</h3>
+        <p>老女人网是面向成熟女性的生活方式平台，聚焦中老年女性健康养生、穿搭美学、情感陪伴与退休生活，以真实内容与温暖社区陪伴每一位女性从容变老。</p>
+      </div>
+      <div>
+        <h3>频道导航</h3>
+        <ul class="footer-links">
+          <li><a href="#columns">健康养生专栏</a></li>
+          <li><a href="#columns">穿搭美学指南</a></li>
+          <li><a href="#experts">驻站作者人物志</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul class="footer-links">
+          <li><a href="#join">投稿与合作</a></li>
+          <li><a href="#join">社区活动报名</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 老女人网 · 成熟女性生活方式平台</span>
+      <span>内容仅供生活参考，健康问题请咨询专业医师</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">作者简介</h3>
+    <p id="modalBody"></p>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"老女人网",
+      "url":"https://www.laonyvren.example/",
+      "description":"老女人网是面向成熟女性的生活方式平台，提供健康养生、穿搭美学、情感陪伴与退休生活资讯。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.laonyvren.example/?s={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "name":"老女人网",
+      "url":"https://www.laonyvren.example/",
+      "description":"专注中老年女性生活方式的内容平台与交流社区。",
+      "foundingDate":"2015"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(showToast._t);
+    showToast._t=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 收起':'☰ 菜单';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=900){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰ 菜单';
+    }
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips=document.querySelectorAll('.chip');
+  var articles=Array.prototype.slice.call(document.querySelectorAll('.article'));
+  var searchInput=document.getElementById('searchInput');
+  var emptyTip=document.getElementById('emptyTip');
+  var currentTag='all';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    articles.forEach(function(a){
+      var tags=a.getAttribute('data-tags')||'';
+      var text=(a.textContent||'').toLowerCase();
+      var matchTag=(currentTag==='all'||tags.indexOf(currentTag)>-1);
+      var matchKw=(!kw||text.indexOf(kw)>-1);
+      if(matchTag&&matchKw){a.classList.remove('hide');visible++;}
+      else{a.classList.add('hide');}
+    });
+    emptyTip.classList.toggle('show',visible===0);
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      c.classList.add('active');
+      currentTag=c.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* 点赞 与 收藏 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var b=btn.querySelector('b');
+      var liked=btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed',liked?'true':'false');
+      b.textContent=parseInt(b.textContent,10)+(liked?1:-1);
+      showToast(liked?'已为这篇专栏点赞':'已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed',saved?'true':'false');
+      btn.innerHTML=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已收藏，可在本期会话中查看':'已取消收藏');
+    });
+  });
+
+  /* 作者简介弹窗 */
+  var modalMask=document.getElementById('modalMask');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalBody=document.getElementById('modalBody');
+  document.querySelectorAll('.author-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      modalTitle.textContent=btn.getAttribute('data-name')+' · '+btn.getAttribute('data-role');
+      modalBody.textContent=btn.getAttribute('data-bio');
+      modalMask.classList.add('show');
+    });
+  });
+  function closeModal(){modalMask.classList.remove('show');}
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  modalMask.addEventListener('click',function(e){if(e.target===modalMask)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 加入社区提示 */
+  document.getElementById('joinBtn').addEventListener('click',function(){
+    showToast('加入申请已收到，老女人网将尽快与您联系');
+  });
+
+  /* 回到顶部 */
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    backTop.classList.toggle('show',window.scrollY>520);
+  });
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
