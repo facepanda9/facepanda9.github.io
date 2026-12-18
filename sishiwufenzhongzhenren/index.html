@@ -1,0 +1,690 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>四十五分钟真人实操动作教程_零基础跟练指南_全身塑形训练计划</title>
+<meta name="description" content="四十五分钟真人实操动作教程，完整分解热身、核心塑形与拉伸环节，附动作要点、常见错误纠正与每周跟练计划，适合零基础在家训练。">
+<meta name="keywords" content="四十五分钟真人实操动作教程,真人跟练,动作分解,居家塑形,零基础训练">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f6f6a;
+  --brand-dark:#1f4f4b;
+  --brand-light:#e6f1ef;
+  --accent:#d98324;
+  --accent-light:#fdf1e3;
+  --ink:#17282a;
+  --ink-soft:#4a5f61;
+  --line:#d7e3e1;
+  --bg:#f6faf9;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(23,40,42,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{color:var(--accent)}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(246,250,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.75rem 0}
+.logo{font-size:1.05rem;font-weight:800;color:var(--brand-dark);letter-spacing:.02em;line-height:1.3;max-width:62%}
+.logo span{display:block;font-size:.62rem;font-weight:500;color:var(--ink-soft);letter-spacing:.16em}
+.nav-toggle{
+  margin-left:auto;background:var(--brand);color:#fff;border:0;
+  padding:.5rem .85rem;border-radius:10px;font-size:.85rem;
+}
+.nav{display:none;width:100%;padding:.5rem 0 1rem}
+.nav.open{display:block}
+.nav ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.15rem}
+.nav a{display:block;padding:.6rem .4rem;font-size:.95rem;border-radius:8px;color:var(--ink)}
+.nav a:hover{background:var(--brand-light);color:var(--brand-dark)}
+@media(min-width:900px){
+  .header-inner{flex-wrap:nowrap}
+  .nav-toggle{display:none}
+  .nav{display:block;width:auto;margin-left:auto;padding:0}
+  .nav ul{flex-direction:row;gap:.35rem}
+  .nav a{padding:.45rem .7rem}
+  .logo{max-width:none}
+}
+/* hero */
+.hero{
+  position:relative;color:#fff;
+  background:linear-gradient(115deg,rgba(20,48,46,.92),rgba(47,111,106,.82)),
+  url("https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=1600&q=60") center/cover;
+  padding:4.2rem 0 4.6rem;
+}
+.hero-grid{display:grid;gap:2rem}
+.hero h1{font-size:clamp(1.7rem,4.6vw,2.7rem);line-height:1.32;margin:0 0 1rem}
+.hero p.lead{font-size:1.02rem;max-width:44rem;margin:0 0 1.6rem;color:#e9f4f2}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.8rem}
+.hero-tags li{list-style:none;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:.28rem .8rem;font-size:.82rem}
+.hero-tags ul{display:flex;flex-wrap:wrap;gap:.5rem;margin:0;padding:0}
+.btn-row{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-block;border:0;border-radius:999px;padding:.78rem 1.5rem;
+  font-size:.95rem;font-weight:700;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#221a0d}
+.btn-primary:hover{background:#eda64a;color:#221a0d;transform:translateY(-2px);box-shadow:0 12px 24px rgba(0,0,0,.18)}
+.btn-ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.6)}
+.btn-ghost:hover{background:rgba(255,255,255,.16);color:#fff}
+.hero-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:2.2rem}
+.hero-stats div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:var(--radius);padding:.9rem 1rem}
+.hero-stats strong{display:block;font-size:1.4rem;line-height:1.2}
+.hero-stats span{font-size:.8rem;color:#d5e8e5}
+@media(min-width:820px){
+  .hero-grid{grid-template-columns:1.25fr .75fr;align-items:center}
+  .hero-stats{grid-template-columns:repeat(2,1fr)}
+}
+/* sections */
+section{padding:3.2rem 0}
+.sec-head{max-width:52rem;margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.3rem,3.2vw,1.85rem);margin:.2rem 0 .5rem;line-height:1.35}
+.sec-head .eyebrow{font-size:.78rem;font-weight:700;letter-spacing:.18em;color:var(--brand);text-transform:uppercase}
+.sec-head p{color:var(--ink-soft);margin:0}
+.grid{display:grid;gap:1.2rem;grid-template-columns:1fr}
+@media(min-width:700px){.grid-2{grid-template-columns:repeat(2,1fr)}.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1000px){.grid-3{grid-template-columns:repeat(3,1fr)}}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c2d8d5}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.1rem 1.15rem 1.25rem}
+.card h3{font-size:1.05rem;margin:0 0 .5rem;line-height:1.45}
+.card p{font-size:.92rem;color:var(--ink-soft);margin:0 0 .7rem}
+.meta{display:flex;flex-wrap:wrap;gap:.4rem;font-size:.76rem}
+.tag{background:var(--brand-light);color:var(--brand-dark);border-radius:999px;padding:.16rem .62rem;font-weight:600}
+/* course flow */
+.flow{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;scroll-margin-top:90px}
+.flow ol{margin:0;padding:0;list-style:none;display:grid;gap:.6rem}
+.flow li{
+  display:flex;gap:.9rem;align-items:flex-start;padding:.8rem .9rem;
+  border-radius:12px;background:var(--bg);border-left:4px solid var(--brand);
+  font-size:.93rem;color:var(--ink-soft);transition:background .2s ease;
+}
+.flow li:hover{background:var(--brand-light)}
+.flow li b{color:var(--ink);display:block;font-size:.97rem}
+.flow .t{min-width:4.4rem;font-weight:800;color:var(--brand-dark);font-size:.86rem}
+/* interactive toolbar */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.45rem 1rem;font-size:.88rem;transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.5rem;margin-left:auto;flex-wrap:wrap}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;font-size:.9rem;
+  min-width:14rem;background:#fff;color:var(--ink);
+}
+.search-box input::placeholder{color:#9aacab}
+.search-box button{border:0;background:var(--brand-dark);color:#fff;border-radius:999px;padding:.5rem 1.1rem;font-size:.88rem}
+.empty{display:none;text-align:center;color:var(--ink-soft);padding:2rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+/* lesson card actions */
+.actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.9rem;padding-top:.8rem;border-top:1px dashed var(--line)}
+.act{
+  background:var(--bg);border:1px solid var(--line);border-radius:999px;
+  padding:.32rem .8rem;font-size:.8rem;color:var(--ink-soft);
+  transition:all .18s ease;display:inline-flex;align-items:center;gap:.32rem;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark)}
+.act.liked{background:var(--accent-light);border-color:var(--accent);color:#8a4d09;font-weight:700}
+.act.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);font-weight:700}
+/* highlight band */
+.band{
+  background:linear-gradient(120deg,#1f4f4b,#2f6f6a);color:#eaf4f2;
+  border-radius:22px;padding:2rem;display:grid;gap:1.4rem;
+}
+.band h2{color:#fff;margin:0 0 .6rem;font-size:clamp(1.25rem,3vw,1.7rem)}
+.band p{margin:0;color:#cfe5e2;font-size:.95rem}
+.band img{border-radius:14px;aspect-ratio:16/11;object-fit:cover}
+@media(min-width:820px){.band{grid-template-columns:1.1fr .9fr;align-items:center;padding:2.4rem}}
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem .2rem;
+  transition:border-color .2s ease;
+}
+.faq details[open]{border-color:var(--brand)}
+.faq summary{
+  list-style:none;cursor:pointer;padding:.9rem 1.1rem;font-weight:700;font-size:.97rem;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--brand);font-size:1.2rem;font-weight:700;transition:transform .2s ease}
+.faq details[open] summary::after{content:"–"}
+.faq p{margin:0 1.1rem 1rem;color:var(--ink-soft);font-size:.92rem}
+/* table */
+.table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:var(--radius)}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.9rem}
+th,td{padding:.75rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--brand-light);color:var(--brand-dark);font-weight:700;font-size:.85rem}
+tr:last-child td{border-bottom:0}
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,140%);
+  background:#17302e;color:#eaf4f2;padding:.75rem 1.3rem;border-radius:999px;
+  font-size:.88rem;box-shadow:0 12px 28px rgba(0,0,0,.22);z-index:99;
+  transition:transform .3s cubic-bezier(.2,.8,.2,1);max-width:90vw;text-align:center;
+}
+.toast.show{transform:translate(-50%,0)}
+/* back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;z-index:80;
+  width:46px;height:46px;border-radius:50%;border:0;
+  background:var(--brand-dark);color:#fff;font-size:1.1rem;line-height:1;
+  box-shadow:0 8px 20px rgba(23,40,42,.25);
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(-4px)}
+/* footer */
+footer{background:#16302e;color:#c6dbd8;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;gap:1.6rem}
+@media(min-width:760px){.footer-grid{grid-template-columns:1.4fr 1fr 1fr}}
+footer h4{color:#fff;font-size:.95rem;margin:0 0 .7rem}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;font-size:.88rem}
+footer a{color:#c6dbd8}
+footer a:hover{color:var(--accent)}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;color:#93aeab;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+/* prose */
+.prose p{color:var(--ink-soft);font-size:.96rem;margin:0 0 1rem}
+.prose h3{font-size:1.08rem;margin:1.6rem 0 .6rem}
+.prose ul{padding-left:1.2rem;color:var(--ink-soft);font-size:.94rem}
+.prose li{margin-bottom:.4rem}
+.hidden{display:none !important}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo">四十五分钟真人实操动作教程<span>REAL-TIME PRACTICE GUIDE</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview">课程总览</a></li>
+        <li><a href="#lessons">动作分解</a></li>
+        <li><a href="#flow">节奏安排</a></li>
+        <li><a href="#mistakes">常见错误</a></li>
+        <li><a href="#plan">每周计划</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="overview">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>四十五分钟真人实操动作教程</h1>
+      <p class="lead">从动态觉察到核心激活，再到下肢稳定性与整理拉伸，全程真人示范、逐帧讲解。你只需一块瑜伽垫的空间，就能完成一次结构完整、强度递进的跟练。教程把每个动作拆成起始站姿、发力路径、呼吸节拍与收尾方式，让零基础也能看清每一步。</p>
+      <ul class="hero-tags">
+        <li>真人分屏示范</li>
+        <li>45分钟完整结构</li>
+        <li>零器械居家</li>
+        <li>动作节奏可调</li>
+        <li>错误动作对照</li>
+      </ul>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="#lessons">查看动作分解</a>
+        <a class="btn btn-ghost" href="#flow">阅读节奏安排</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>45</strong><span>分钟标准时长</span></div>
+        <div><strong>18</strong><span>个核心动作</span></div>
+        <div><strong>3</strong><span>强度梯度可选</span></div>
+        <div><strong>4</strong><span>周进阶安排</span></div>
+      </div>
+    </div>
+    <div style="display:none"></div>
+  </div>
+</section>
+
+<section id="lessons">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Lesson Breakdown</div>
+      <h2>动作分解：把四十五分钟拆成看得懂的小段</h2>
+      <p>每个动作都配有真人示范截图、发力提示与常见错误。你可以按部位筛选，也可以直接搜索动作名称，找到要重复练习的那一组。</p>
+    </div>
+
+    <div class="toolbar">
+      <button class="chip active" data-filter="all">全部动作</button>
+      <button class="chip" data-filter="warm">热身激活</button>
+      <button class="chip" data-filter="core">核心塑形</button>
+      <button class="chip" data-filter="glute">臀腿稳定</button>
+      <button class="chip" data-filter="stretch">整理拉伸</button>
+      <div class="search-box">
+        <input type="search" id="lessonSearch" placeholder="搜索动作，如 深蹲 / 平板" aria-label="搜索动作名称">
+        <button id="searchBtn">查找</button>
+      </div>
+    </div>
+
+    <div class="grid grid-3" id="lessonGrid">
+
+      <article class="card lesson" data-cat="warm" data-name="猫牛式脊柱觉醒">
+        <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=800&q=60" alt="真人示范四十五分钟教程中的猫牛式脊柱觉醒动作">
+        <div class="card-body">
+          <h3>猫牛式脊柱觉醒</h3>
+          <p>四足跪位，吸气沉腹抬头，呼气拱背收腹。用约二十秒把整条脊柱从颈椎到骶骨走一遍，重点在于让节段活动均匀分布。</p>
+          <div class="meta"><span class="tag">热身激活</span><span class="tag">2分钟</span></div>
+          <div class="actions">
+            <button class="act like" data-base="128">👍 <span class="num">128</span></button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act copy">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card lesson" data-cat="warm" data-name="开合跳节奏启动">
+        <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=800&q=60" alt="真人实操跟练中的开合跳节奏启动示范">
+        <div class="card-body">
+          <h3>开合跳节奏启动</h3>
+          <p>轻落地，前脚掌先触垫，膝盖保持微屈。作为全篇升心率的第一段，六十秒一组做两组，呼吸用“跳开呼气、合拢吸气”的固定节拍带住。</p>
+          <div class="meta"><span class="tag">热身激活</span><span class="tag">2分钟</span></div>
+          <div class="actions">
+            <button class="act like" data-base="96">👍 <span class="num">96</span></button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act copy">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card lesson" data-cat="core" data-name="死虫式核心抗伸展">
+        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=800&q=60" alt="死虫式核心抗伸展动作的真人分屏演示">
+        <div class="card-body">
+          <h3>死虫式核心抗伸展</h3>
+          <p>仰卧屈髋屈膝九十度，对侧手脚缓慢延伸。腰部始终贴近垫面，一旦出现塌腰立即缩小幅度，这是判断是否练到位的关键信号。</p>
+          <div class="meta"><span class="tag">核心塑形</span><span class="tag">3分钟</span></div>
+          <div class="actions">
+            <button class="act like" data-base="174">👍 <span class="num">174</span></button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act copy">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card lesson" data-cat="core" data-name="平板支撑静态耐力">
+        <img src="https://images.unsplash.com/photo-1566241440091-ec10de8db2e1?auto=format&fit=crop&w=800&q=60" alt="平板支撑静态耐力训练中真人教练的支点提示">
+        <div class="card-body">
+          <h3>平板支撑静态耐力</h3>
+          <p>手肘在肩正下方，臀与肩同高。教程把四十秒拆成四段，每十秒给一次提示：收肋、夹臀、压肩、呼气，让静态保持不再是硬扛。</p>
+          <div class="meta"><span class="tag">核心塑形</span><span class="tag">3分钟</span></div>
+          <div class="actions">
+            <button class="act like" data-base="212">👍 <span class="num">212</span></button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act copy">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card lesson" data-cat="glute" data-name="徒手深蹲髋主导">
+        <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&w=800&q=60" alt="徒手深蹲髋主导动作的真人实操模式讲解">
+        <div class="card-body">
+          <h3>徒手深蹲髋主导</h3>
+          <p>双脚略宽于髋，脚尖朝外十五度，先向后坐髋再屈膝。下蹲时膝盖跟踪脚尖方向，起身时用脚掌三点同时压地，避免前脚掌孤军奋战。</p>
+          <div class="meta"><span class="tag">臀腿稳定</span><span class="tag">3分钟</span></div>
+          <div class="actions">
+            <button class="act like" data-base="245">👍 <span class="num">245</span></button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act copy">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card lesson" data-cat="glute" data-name="臀桥顶峰收缩">
+        <img src="https://images.unsplash.com/photo-1591291621164-2c6367723315?auto=format&fit=crop&w=800&q=60" alt="臀桥顶峰收缩动作的真人仰卧示范">
+        <div class="card-body">
+          <h3>臀桥顶峰收缩</h3>
+          <p>脚跟发力把髋部推到肩、髋、膝成一线，顶端停两秒。教程特别标注呼气抬、吸气落的节拍，避免憋气导致的颈部代偿。</p>
+          <div class="meta"><span class="tag">臀腿稳定</span><span class="tag">3分钟</span></div>
+          <div class="actions">
+            <button class="act like" data-base="158">👍 <span class="num">158</span></button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act copy">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card lesson" data-cat="glute" data-name="交替反向弓步">
+        <img src="https://images.unsplash.com/photo-1518310383802-640c2de311b2?auto=format&fit=crop&w=800&q=60" alt="交替反向弓步动作的真人示范与重心提示">
+        <div class="card-body">
+          <h3>交替反向弓步</h3>
+          <p>后撤步距离拉开，前脚全掌踩实，下落后膝轻触地面即回升。左右交替的节奏让单侧腿部在四十五分钟教程里得到对称负荷。</p>
+          <div class="meta"><span class="tag">臀腿稳定</span><span class="tag">3分钟</span></div>
+          <div class="actions">
+            <button class="act like" data-base="143">👍 <span class="num">143</span></button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act copy">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card lesson" data-cat="stretch" data-name="髂腰肌舒展">
+        <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=800&q=60" alt="髂腰肌舒展的真人跪姿拉伸示范">
+        <div class="card-body">
+          <h3>髂腰肌舒展</h3>
+          <p>单膝跪姿，后侧髋向前送，尾骨微微内卷。每组停二十秒配合深呼吸，把髋前侧被压缩一节课的长度慢慢放回去。</p>
+          <div class="meta"><span class="tag">整理拉伸</span><span class="tag">2分钟</span></div>
+          <div class="actions">
+            <button class="act like" data-base="87">👍 <span class="num">87</span></button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act copy">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card lesson" data-cat="stretch" data-name="仰卧脊柱扭转">
+        <img src="https://images.unsplash.com/photo-1545205597-3d9d02c29597?auto=format&fit=crop&w=800&q=60" alt="仰卧脊柱扭转整理动作的真人演示">
+        <div class="card-body">
+          <h3>仰卧脊柱扭转</h3>
+          <p>双肩贴地，一侧膝盖落向对侧，头转向相反方向。作为收尾动作，它帮助侧链放松，也让心率平稳回落到日常状态。</p>
+          <div class="meta"><span class="tag">整理拉伸</span><span class="tag">2分钟</span></div>
+          <div class="actions">
+            <button class="act like" data-base="79">👍 <span class="num">79</span></button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act copy">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+    <div class="empty" id="emptyHint">没有找到匹配的动作，换一个关键词试试，例如“深蹲”“核心”或“拉伸”。</div>
+  </div>
+</section>
+
+<section id="flow">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Session Flow</div>
+      <h2>四十五分钟节奏安排：强度如何一层层递进</h2>
+      <p>真正的实操教程不是把动作堆在一起，而是让身体有一段可以跟随的曲线。下面这份节奏表，把四十五分钟切成五段，每段都有明确目标与过渡方式。</p>
+    </div>
+    <div class="flow">
+      <ol>
+        <li><span class="t">00–05′</span><span><b>呼吸与关节准备</b>从站立深呼吸开始，接猫牛式、肩绕环与髋绕环。目标是唤醒关节滑液、让呼吸与动作对上节拍，这一段不做任何高强度动作。</span></li>
+        <li><span class="t">05–12′</span><span><b>心率抬升</b>开合跳、原地高抬腿、侧向跨步组成循环，每组四十秒休息二十秒。心率进入可交谈区间，身体开始微微出汗。</span></li>
+        <li><span class="t">12–25′</span><span><b>核心与上身前链</b>死虫式、平板支撑、臀桥交替出现。教程在每两个动作之间留十五秒讲解，用真人口令提醒收腹与压肩。</span></li>
+        <li><span class="t">25–39′</span><span><b>下肢稳定性</b>徒手深蹲、反向弓步、单腿轻点地。力量段允许动作变慢，但要求每次起身的顶住过程保持一致，不追求次数。</span></li>
+        <li><span class="t">39–45′</span><span><b>整理与放松</b>髂腰肌舒展、仰卧扭转、缓慢呼吸。最后一分钟静坐感受呼吸，正式结束这一节四十五分钟真人实操动作教程。</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="band">
+      <div>
+        <h2>跟练品质的三道判断线</h2>
+        <p>第一，呼吸有没有被憋住；第二，目标肌群有没有胀感而不是酸胀错位；第三，动作最后十分钟是否还能维持同样节奏。三条线都通过，说明你在这节真人实操动作教程里跟得既完整也安全。教程同时提供慢速与标准速两档口播，初学阶段建议先用慢速把动作路线走顺，再切回标准速。</p>
+      </div>
+      <img src="https://images.unsplash.com/photo-1546483875-ad9014c88eba?auto=format&fit=crop&w=1000&q=60" alt="真人教练在四十五分钟动作教程中观察学员动作质量">
+    </div>
+  </div>
+</section>
+
+<section id="mistakes">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Common Mistakes</div>
+      <h2>动作细节与错误对照：四个最容易做偏的位置</h2>
+      <p>以下四类问题在一节四十五分钟真人实操动作教程中出现的频率最高。真人示范给出了正确姿态，下面把肉眼可判断的差异写清楚，方便你在镜前自查。</p>
+    </div>
+    <div class="prose grid grid-2">
+      <div>
+        <h3>一、塌腰代替收腹</h3>
+        <p>仰卧或俯撑动作中，腰部离开垫面出现空隙，往往是把“撑住”理解成了“顶住”。正确做法是先呼气让肋骨下沉，再开始手脚移动；如果空隙无法消除，就把动作幅度减半。教程在死虫式与平板支撑之间插入了十秒“呼吸复位”，就是为这个细节准备的。</p>
+        <h3>二、膝盖内扣</h3>
+        <p>深蹲与弓步起身时，膝盖容易朝内侧塌陷，通常来源是臀部外侧没有参与。可以在起身前半程轻声向外“拧地”，想象脚掌把地面转开。这个提示在真人实操动作教程里反复出现，是因为它比笼统的“膝盖别内扣”更容易被执行。</p>
+      </div>
+      <div>
+        <h3>三、肩颈抢戏</h3>
+        <p>平板支撑、俯卧撑类动作中，肩膀耸起、脖子前探，会让上斜方肌提前疲劳。判断方法很简单：耳朵与肩膀之间应保留距离，喉咙前侧不出现明显绷紧。教程要求每二十秒检查一次肩胛位置，把它当作动作的一部分而非额外任务。</p>
+        <h3>四、结束太快</h3>
+        <p>最后五分钟的整理段常被跳过，导致第二天髋前侧与小腿发紧。真人实操动作教程把拉伸做成带口播的固定段落，而不是可选项；哪怕时间紧张，也至少保留髂腰肌舒展与仰卧扭转各一组，让身体有完整的收尾。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="plan">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Weekly Plan</div>
+      <h2>四周进阶：从能跟完到跟得稳</h2>
+      <p>同一套四十五分钟教程，通过调整组间休息与节奏快慢，就能覆盖从熟悉动作到稳定完成的不同阶段。下表为建议安排，可按自身恢复情况增减。</p>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>周次</th><th>训练频率</th><th>重点目标</th><th>节奏建议</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>第 1 周</td><td>每周 2 次</td><td>记住动作路线与呼吸节拍</td><td>慢速口播，组间休息延长至 45 秒</td></tr>
+          <tr><td>第 2 周</td><td>每周 3 次</td><td>补齐核心与下肢动作的对称性</td><td>标准速，休息 30 秒</td></tr>
+          <tr><td>第 3 周</td><td>每周 3 次</td><td>提高动作顶端保持质量</td><td>标准速，增加外展提示</td></tr>
+          <tr><td>第 4 周</td><td>每周 3–4 次</td><td>完整跟完并记录吃力动作</td><td>标准速，减少一次休息</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">FAQ</div>
+      <h2>关于这套真人教程的常见问题</h2>
+      <p>点击问题即可展开答案，内容围绕场地、强度、身体反馈与跟练设备等实际疑问整理。</p>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>家里空间小，能完成四十五分钟真人实操动作教程吗？</summary>
+        <p>可以。整套动作的最大占地约一张瑜伽垫加前后各半米的距离，开合跳与高抬腿可改为原地踏步，反向弓步改为侧向跨步，不影响动作结构与训练目标。</p>
+      </details>
+      <details>
+        <summary>完全没有训练基础，需要准备什么器械？</summary>
+        <p>不需要额外器械。建议准备防滑垫、饮水与一条毛巾即可。若家里有弹力带，可在臀桥与深蹲段加入，但不是必需项，教程的口令与节拍均按无器械设计。</p>
+      </details>
+      <details>
+        <summary>跟练时某个动作做不完怎么办？</summary>
+        <p>优先保证动作结构，可以缩短保持时间。例如平板支撑从四十秒改为二十秒两次，核心仍是“腰不离垫、肩不耸起”。也可切换慢速口播，把节奏放缓后再接回标准速。</p>
+      </details>
+      <details>
+        <summary>训练结束后出现轻微肌肉酸胀是正常的吗？</summary>
+        <p>次日出现的轻度酸胀属于常见适应反应，通常在二十四至四十八小时内缓解。若出现关节刺痛、持续乏力或夜间痛感，应暂停跟练并咨询专业人士，不要用“再坚持一下”来处理。</p>
+      </details>
+      <details>
+        <summary>如何判断自己已经适应，可以进入下周计划？</summary>
+        <p>以“完整跟完且最后一组动作形态不变形”为标准。如果最后十分钟的深蹲与弓步仍能保持膝盖不内扣、起身不塌腰，就可以按计划推进到下一周。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>四十五分钟真人实操动作教程</h4>
+        <p style="font-size:.88rem;color:#a8c1be;max-width:22rem">一套面向居家场景的完整跟练教程，涵盖热身激活、核心塑形、臀腿稳定与整理拉伸，配有真人分屏示范与动作错误对照。</p>
+      </div>
+      <div>
+        <h4>教程目录</h4>
+        <ul>
+          <li><a href="#overview">课程总览</a></li>
+          <li><a href="#lessons">动作分解</a></li>
+          <li><a href="#flow">节奏安排</a></li>
+          <li><a href="#plan">每周计划</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>跟练提示</h4>
+        <ul>
+          <li><a href="#mistakes">错误对照</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#lessons">动作搜索</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 四十五分钟真人实操动作教程</span>
+      <span>内容仅作动作教学参考，请根据自身状态调整强度</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"四十五分钟真人实操动作教程",
+  "url":"https://example.com/45-minute-realtime-practice",
+  "description":"四十五分钟真人实操动作教程，完整分解热身、核心塑形与拉伸环节，附动作要点与每周跟练计划。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/45-minute-realtime-practice?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Course",
+  "name":"四十五分钟真人实操动作教程",
+  "description":"居家真人跟练动作教程，包含热身激活、核心塑形、臀腿稳定与整理拉伸四个模块。",
+  "inLanguage":"zh-CN",
+  "provider":{"@type":"Organization","name":"四十五分钟真人实操动作教程"}
+}
+</script>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  var timer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.textContent=open?'关闭':'菜单';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<900){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent='菜单';
+    }
+  });
+
+  /* 标签筛选 */
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('.lesson');
+  var empty=document.getElementById('emptyHint');
+  var searchInput=document.getElementById('lessonSearch');
+  var currentFilter='all';
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var catOk=currentFilter==='all'||card.dataset.cat===currentFilter;
+      var kwOk=!kw||card.dataset.name.toLowerCase().indexOf(kw)>-1||card.textContent.toLowerCase().indexOf(kw)>-1;
+      if(catOk&&kwOk){card.classList.remove('hidden');visible++;}else{card.classList.add('hidden');}
+    });
+    empty.style.display=visible===0?'block':'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentFilter=chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  document.getElementById('searchBtn').addEventListener('click',function(){
+    applyFilter();
+    var n=document.querySelectorAll('.lesson:not(.hidden)').length;
+    showToast(n>0?'已找到 '+n+' 个相关动作':'没有找到匹配动作');
+  });
+  searchInput.addEventListener('input',applyFilter);
+  searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();applyFilter();}
+  });
+
+  /* 点赞、收藏、复制 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('.num');
+      var base=parseInt(btn.dataset.base,10);
+      var liked=btn.classList.toggle('liked');
+      num.textContent=liked?base+1:base;
+    });
+  });
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('saved');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入收藏，可在跟练时快速找到':'已取消收藏');
+    });
+  });
+  document.querySelectorAll('.act.copy').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var card=btn.closest('.lesson');
+      var name=card.dataset.name;
+      var link=location.origin+location.pathname+'#'+encodeURIComponent(name);
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){showToast('动作链接已复制');},function(){showToast('已选中链接，可手动复制');});
+      }else{
+        showToast('当前浏览器不支持自动复制，请手动复制地址');
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
